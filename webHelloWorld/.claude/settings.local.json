@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(timeout 5 node server/src/index.js)",
+      "Bash(node -e \":*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
